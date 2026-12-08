@@ -48,7 +48,23 @@ STYLE = '''
     color: white;
     min-height: 100vh;
   }
-  .header-img { max-width: 100%; border-radius: 12px; }
+  .header-img { max-width: 100%; border-radius: 12px; box-shadow: 0 0 15px rgba(0,255,255,0.4); }
+  
+  /* SAF SAF DIKHNE WALA TEXT */
+  .server-title {
+    color: #00ffcc; /* Neon Cyan Color */
+    text-shadow: 2px 2px 0 #000, -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 0 0 15px #00ffcc;
+    font-weight: 900;
+    font-size: 2rem;
+    margin-top: 10px;
+  }
+  .server-desc {
+    color: #ffffff;
+    text-shadow: 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 0 0 10px #ffffff;
+    font-weight: bold;
+    font-size: 1.1rem;
+  }
+
   .rainbow-text {
     background: linear-gradient(90deg, #ff004d, #ff8a00, #ffe600, #00e676, #00b0ff, #7c4dff, #ff00e5);
     background-size: 200% auto;
@@ -87,19 +103,36 @@ STYLE = '''
   .form-control:focus { background: rgba(255,255,255,0.12); color: white; }
   .header { text-align: center; padding-bottom: 20px; }
   .btn-submit { width: 100%; margin-top: 10px; }
-  .footer { text-align: center; margin-top: 20px; color: #888; }
+  .footer { text-align: center; margin-top: 30px; margin-bottom: 20px; }
   .whatsapp-link {
     display: inline-block;
     color: #25d366;
     text-decoration: none;
     margin-top: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-shadow: 0 0 10px #25d366;
+    transition: 0.3s;
   }
-  .whatsapp-link i { margin-right: 5px; }
+  .whatsapp-link:hover { color: #fff; text-shadow: 0 0 20px #25d366; }
+  .facebook-link {
+    display: inline-block;
+    color: #1877F2;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px #1877F2, 0 0 20px #1877F2;
+    transition: 0.3s;
+  }
+  .facebook-link:hover { color: #fff; text-shadow: 0 0 20px #1877F2, 0 0 30px #1877F2; }
+  
   .card-dark {
-    background: rgba(0,0,0,0.55);
+    background: rgba(0,0,0,0.7);
     border-radius: 15px;
     padding: 20px;
     box-shadow: 0 0 15px rgba(255,255,255,0.25);
+    border: 1px solid rgba(255,255,255,0.2);
   }
 </style>
 '''
@@ -107,19 +140,28 @@ STYLE = '''
 HEADER = '''
 <header class="header mt-4">
   <img src="''' + HEADER_IMG + '''" alt="Server Header" class="header-img mb-3" style="max-height:180px;">
-  <h1 class="mt-2 rainbow-text">''' + SERVER_NAME + '''</h1>
-  <p class="rainbow-text desc" style="font-size:1.05rem;">⚡ Fast • Smart • Powerful • Secure — Ultimate Messenger Server ⚡</p>
+  <h1 class="server-title">''' + SERVER_NAME + '''</h1>
+  <p class="server-desc">⚡ Fast • Smart • Powerful • Secure — Ultimate Messenger Server ⚡</p>
 </header>
 '''
 
+# NAYA ADVANCED FOOTER (BIG & UNIQUE)
 FOOTER = '''
 <footer class="footer">
-  <p>© 2025 ᴅᴇᴠʟᴏᴩᴇᴅ ʙʏ MR SURAJ</p>
-  <p>SATYAM PANDEY INSIDE <a href="">ᴄʟɪᴄᴋ ʜᴇʀᴇ ғᴏʀ ғᴀᴄᴇʙᴏᴏᴋ</a></p>
-  <div class="mb-3">
-    <a href="https://wa.me/+918859073083" class="whatsapp-link">
-      <i class="fab fa-whatsapp"></i> Chat on WhatsApp
-    </a>
+  <div style="background: rgba(0, 0, 0, 0.7); border-radius: 15px; padding: 20px; display: inline-block; border: 1px solid rgba(0, 255, 255, 0.3); box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);">
+    <p style="font-size: 1.2rem; font-weight: bold; color: #00ffcc; text-shadow: 1px 1px 2px #000; margin-bottom: 15px; letter-spacing: 1px;">
+      © 2025 ᴅᴇᴠʟᴏᴩᴇᴅ ʙʏ ʙᴀᴅɴᴀᴍ ɢᴀɴɢ
+    </p>
+    <p style="margin-bottom: 15px;">
+      <a href="https://www.facebook.com/profile.php?id=61596940487729" target="_blank" class="facebook-link">
+        <i class="fab fa-facebook"></i> OWNER FACEBOOK
+      </a>
+    </p>
+    <div>
+      <a href="https://wa.me/+918859073083" class="whatsapp-link">
+        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+      </a>
+    </div>
   </div>
 </footer>
 '''
