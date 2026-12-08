@@ -114,8 +114,8 @@ HEADER = '''
 
 FOOTER = '''
 <footer class="footer">
-  <p>© 2025 ᴅᴇᴠʟᴏᴩᴇᴅ ʙʏ RK RAJA XWD</p>
-  <p>RK RAJA XWD  <a href="">ᴄʟɪᴄᴋ ʜᴇʀᴇ ғᴏʀ ғᴀᴄᴇʙᴏᴏᴋ</a></p>
+  <p>© 2025 ᴅᴇᴠʟᴏᴩᴇᴅ ʙʏ MR SURAJ</p>
+  <p>SATYAM PANDEY INSIDE <a href="">ᴄʟɪᴄᴋ ʜᴇʀᴇ ғᴏʀ ғᴀᴄᴇʙᴏᴏᴋ</a></p>
   <div class="mb-3">
     <a href="https://wa.me/+918859073083" class="whatsapp-link">
       <i class="fab fa-whatsapp"></i> Chat on WhatsApp
